@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio | Koleksi Proyek - Dzaky Hilmy Haidar</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styling.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script>(function(d){d.classList.add('js');if(window.gsap){d.classList.add('gsap-ok');try{if(sessionStorage.getItem('dhh-nav')==='1'){d.classList.add('cover');setTimeout(function(){d.classList.remove('cover')},3000)}}catch(e){}}})(document.documentElement)</script>
+</head>
+<body class="is-hall">
+<div class="curtain" aria-hidden="true"><span>Loading archive</span></div>
+<div class="progress" aria-hidden="true"></div>
+<header class="topbar"><div class="wrap topbar__in">
+<a class="brand" href="index.html"><i></i>DHH Portfolio<span class="muted">&nbsp;// Archive of Systems Built</span></a>
+<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+<ul class="nav" id="nav"><li><a href="index.html"><sup>01</sup>Beranda</a></li><li><a href="about_me.html"><sup>02</sup>Tentang Saya</a></li><li><a href="portfolio.html" aria-current="page"><sup>03</sup>Portofolio</a></li><li><a href="pendidikan.html"><sup>04</sup>Pendidikan</a></li><li><a href="pengalaman.html"><sup>05</sup>Pengalaman</a></li><li><a href="blog.html"><sup>06</sup>Blog</a></li><li><a href="contact.html"><sup>07</sup>Kontak</a></li></ul>
+</div></header>
+<main id="main">
+<div class="wrap">
+<header class="pagehead"><span class="kicker">Exhibition Hall // Archive 2026</span>
+<h1 data-split>Portfolio Teknis &amp; Bisnis</h1><p class="meta mono">[ 08 artifacts ]</p>
+<p data-reveal style="grid-column:1 / span 7">Kumpulan sistem yang saya bangun, analisis data yang saya kerjakan, dan bisnis yang saya kelola bersama mitra.</p></header>
+<div class="group-head" data-reveal><span class="kicker">Wing A</span><h3>Pengembangan Sistem &amp; Web</h3><p>Proyek pengembangan perangkat lunak, dari sistem internal perusahaan hingga aplikasi IoT.</p></div><ul class="hall"><li data-reveal><a class="artifact" href="porto_4.html" data-no="04" data-alt="" data-stack="Laravel 13 · PHP · Livewire" data-preview="">
+<span class="artifact__no">ARTIFACT // 04</span>
+<span><span class="artifact__title">Sistem Keuangan Internal MES</span><span class="artifact__cat mono">Sistem Informasi &nbsp;/&nbsp; 2026</span>
+<span class="artifact__col" style="display:block;margin-top:14px;max-width:46ch">Kas, approval berjenjang, quotation, invoice, dan payroll untuk PT Mirai Energy Supply (Laravel &amp; Livewire).</span><span class="mono" style="display:block;margin-top:16px;color:var(--red)">Baca Selengkapnya &rarr; / Inspect artifact</span></span>
+<span class="artifact__col"><span class="mono">The Challenge / System Gap</span>Kontrol kas yang tertelusur: setiap pengeluaran proyek harus diajukan, diperiksa, disetujui, lalu dibayar dengan bukti.</span>
+<span class="artifact__col artifact__col--c"><span class="mono">The Architecture</span>Laravel + Livewire dengan RBAC 5 peran, aturan bisnis di aplikasi dan database (trigger &amp; CHECK), serta audit log append-only.</span>
+<svg class="arrow artifact__arrow" viewBox="0 0 16 10" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M0 5h15M11 1l4 4-4 4"/></svg></a></li><li data-reveal><a class="artifact" href="porto_5.html" data-no="05" data-alt="" data-stack="PHP 8.1+ · MySQL · Tailwind CSS" data-preview="">
+<span class="artifact__no">ARTIFACT // 05</span>
+<span><span class="artifact__title">MES Quotation</span><span class="artifact__cat mono">Sistem Informasi &nbsp;/&nbsp; 2026</span>
+<span class="artifact__col" style="display:block;margin-top:14px;max-width:46ch">Aplikasi PHP MVC untuk membuat dan mencetak surat penawaran A4 berformat PDF.</span><span class="mono" style="display:block;margin-top:16px;color:var(--red)">Baca Selengkapnya &rarr; / Inspect artifact</span></span>
+<span class="artifact__col"><span class="mono">The Challenge / System Gap</span>Membuat surat penawaran A4 yang rapi dan seragam cukup dengan mengisi data pelanggan dan item.</span>
+<span class="artifact__col artifact__col--c"><span class="mono">The Architecture</span>PHP MVC tanpa framework (Core, Controllers, Models, Views), ekspor PDF DomPDF, dan konfigurasi rahasia via .env.</span>
+<svg class="arrow artifact__arrow" viewBox="0 0 16 10" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M0 5h15M11 1l4 4-4 4"/></svg></a></li><li data-reveal><a class="artifact" href="porto_6.html" data-no="06" data-alt="Tampilan beranda website Company Profile Mirai Energy Supply" data-stack="HTML5 · CSS3 · JavaScript (Vanilla)" data-preview="img_compro_mes.png">
+<span class="artifact__no">ARTIFACT // 06</span>
+<span><span class="artifact__title">Company Profile Mirai Energy Supply</span><span class="artifact__cat mono">Website &nbsp;/&nbsp; 2026</span>
+<span class="artifact__col" style="display:block;margin-top:14px;max-width:46ch">Website profil perusahaan energi berkelanjutan dengan katalog produk, mode gelap, dan integrasi WhatsApp.</span><span class="mono" style="display:block;margin-top:16px;color:var(--red)">Baca Selengkapnya &rarr; / Inspect artifact</span></span>
+<span class="artifact__col"><span class="mono">The Challenge / System Gap</span>Menyediakan media digital yang dapat dipercaya calon mitra industri bagi perusahaan energi berkelanjutan berprinsip ESG.</span>
+<span class="artifact__col artifact__col--c"><span class="mono">The Architecture</span>Website statis 9 halaman dengan routing sederhana, komponen header, sidebar, dan footer dimuat dinamis, serta formulir terhubung WhatsApp.</span>
+<svg class="arrow artifact__arrow" viewBox="0 0 16 10" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M0 5h15M11 1l4 4-4 4"/></svg></a></li><li data-reveal><a class="artifact" href="porto_7.html" data-no="07" data-alt="" data-stack="Laravel 12 · PHP · Laravel Breeze" data-preview="">
+<span class="artifact__no">ARTIFACT // 07</span>
+<span><span class="artifact__title">SI-MOM</span><span class="artifact__cat mono">Sistem Informasi &nbsp;/&nbsp; 2026</span>
+<span class="artifact__col" style="display:block;margin-top:14px;max-width:46ch">Sistem manajemen organisasi mahasiswa: departemen, rapat &amp; notulensi, inventaris, dan berkas (Laravel 12).</span><span class="mono" style="display:block;margin-top:16px;color:var(--red)">Baca Selengkapnya &rarr; / Inspect artifact</span></span>
+<span class="artifact__col"><span class="mono">The Challenge / System Gap</span>Data anggota, notulensi, dan peminjaman barang organisasi kampus tersebar di banyak tempat.</span>
+<span class="artifact__col artifact__col--c"><span class="mono">The Architecture</span>Pola MVC Laravel dengan middleware peran, 10 model, serta migration dan seeder data awal.</span>
+<svg class="arrow artifact__arrow" viewBox="0 0 16 10" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M0 5h15M11 1l4 4-4 4"/></svg></a></li><li data-reveal><a class="artifact" href="porto_8.html" data-no="08" data-alt="Dashboard GardenTech Smart Garden" data-stack="ESP32 · MQTT (HiveMQ) · FastAPI" data-preview="img_gardentech.png">
+<span class="artifact__no">ARTIFACT // 08</span>
+<span><span class="artifact__title">GardenTech Smart Garden</span><span class="artifact__cat mono">IoT &nbsp;/&nbsp; 2026</span>
+<span class="artifact__col" style="display:block;margin-top:14px;max-width:46ch">Dashboard IoT dengan ESP32, MQTT, dan FastAPI untuk memantau dan mengendalikan kebun cerdas.</span><span class="mono" style="display:block;margin-top:16px;color:var(--red)">Baca Selengkapnya &rarr; / Inspect artifact</span></span>
+<span class="artifact__col"><span class="mono">The Challenge / System Gap</span>Memantau dan mengendalikan kebun cerdas secara real-time, dua arah, dari sensor hingga aktuator.</span>
+<span class="artifact__col artifact__col--c"><span class="mono">The Architecture</span>ESP32 → broker HiveMQ (MQTT) → backend FastAPI → MySQL → dashboard web.</span>
+<svg class="arrow artifact__arrow" viewBox="0 0 16 10" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M0 5h15M11 1l4 4-4 4"/></svg></a></li></ul><div class="group-head" data-reveal><span class="kicker">Wing B</span><h3>Analisis Data</h3><p>Eksplorasi data menggunakan Python untuk menemukan insight yang dapat ditindaklanjuti.</p></div><ul class="hall"><li data-reveal><a class="artifact" href="porto_1.html" data-no="01" data-alt="Visualisasi Analisis Saham Global" data-stack="Python · Pandas · Seaborn" data-preview="Hasil_Porto_Data Analyst_1.png">
+<span class="artifact__no">ARTIFACT // 01</span>
+<span><span class="artifact__title">Analisis Saham Global</span><span class="artifact__cat mono">Teknis &nbsp;/&nbsp; 2026</span>
+<span class="artifact__col" style="display:block;margin-top:14px;max-width:46ch">Analisis Komparatif Indeks Saham Global: Risiko, Return, dan Korelasi Pasar.</span><span class="mono" style="display:block;margin-top:16px;color:var(--red)">Baca Selengkapnya &rarr; / Inspect artifact</span></span>
+<span class="artifact__col"><span class="mono">The Challenge / System Gap</span>Memetakan tren jangka panjang, profil risiko vs imbal hasil, dan ketergantungan antar 14 indeks bursa dari lebih dari 110.000 baris data historis.</span>
+<span class="artifact__col artifact__col--c"><span class="mono">The Architecture</span>Pipeline EDA: pembersihan data, optimasi memori float32, return harian, serta indikator MA50 dan MA200.</span>
+<svg class="arrow artifact__arrow" viewBox="0 0 16 10" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M0 5h15M11 1l4 4-4 4"/></svg></a></li><li data-reveal><a class="artifact" href="porto_2.html" data-no="02" data-alt="Analisis Deteksi Deepfake" data-stack="Jupyter Notebook · Analisis Metadata Forensik" data-preview="Projek_2.png">
+<span class="artifact__no">ARTIFACT // 02</span>
+<span><span class="artifact__title">Analisis Deteksi Deepfake</span><span class="artifact__cat mono">Teknis &nbsp;/&nbsp; 2026</span>
+<span class="artifact__col" style="display:block;margin-top:14px;max-width:46ch">Deepfake Detection Analysis: Identifikasi Media Sintetis &amp; Audit Karakteristik AI.</span><span class="mono" style="display:block;margin-top:16px;color:var(--red)">Baca Selengkapnya &rarr; / Inspect artifact</span></span>
+<span class="artifact__col"><span class="mono">The Challenge / System Gap</span>Mengukur performa algoritma pendeteksi dan mengaudit bias pada lebih dari 6.500 sampel wajah asli dan buatan AI.</span>
+<span class="artifact__col artifact__col--c"><span class="mono">The Architecture</span>Audit metadata forensik: kategorisasi resolusi dan tingkat kesulitan, vectorization untuk statistik distribusi metode.</span>
+<svg class="arrow artifact__arrow" viewBox="0 0 16 10" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M0 5h15M11 1l4 4-4 4"/></svg></a></li></ul><div class="group-head" data-reveal><span class="kicker">Wing C</span><h3>Bisnis</h3><p>Bisnis yang saya miliki dan ikut kelola.</p></div><ul class="hall"><li data-reveal><a class="artifact" href="porto_3.html" data-no="03" data-alt="D&#x27;Roasting Indonesia Cabang Villa Tangerang" data-stack="Bisnis · Monitoring Keuangan" data-preview="DRoasting.jpeg">
+<span class="artifact__no">ARTIFACT // 03</span>
+<span><span class="artifact__title">D&#x27;Roasting Indonesia Cabang Villa Tangerang</span><span class="artifact__cat mono">Bisnis &nbsp;/&nbsp; 2026</span>
+<span class="artifact__col" style="display:block;margin-top:14px;max-width:46ch">Kepemilikan 20% atas cabang kuliner ayam panggang guling: model bisnis, peran saya, dan strategi pengembangan.</span><span class="mono" style="display:block;margin-top:16px;color:var(--red)">Baca Selengkapnya &rarr; / Inspect artifact</span></span>
+<span class="artifact__col"><span class="mono">The Challenge / System Gap</span>Menjaga imbal hasil cabang kuliner 24 jam yang dijalankan bersama mitra pengelola melalui pengawasan keuangan dan arah strategi.</span>
+<span class="artifact__col artifact__col--c"><span class="mono">The Architecture</span>Model bisnis slow roasting, pemasaran Instagram, serta pemantauan penjualan, profitabilitas, arus kas, inventaris, dan ROI.</span>
+<svg class="arrow artifact__arrow" viewBox="0 0 16 10" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M0 5h15M11 1l4 4-4 4"/></svg></a></li></ul>
+</div>
+</main>
+<footer class="footer"><div class="wrap footer__in">
+<div><p class="footer__big">Dzaky Hilmy Haidar</p>
+<p>&copy; 2026 <strong>Dzaky Hilmy Haidar</strong>. All Rights Reserved.</p></div>
+<p>Archive // 2026 &nbsp;&middot;&nbsp; <a href="portfolio.html">Exhibition Hall</a> &nbsp;&middot;&nbsp; <a href="contact.html">Contact</a></p>
+</div></footer>
+<script src="logic.js"></script>
+</body>
+</html>

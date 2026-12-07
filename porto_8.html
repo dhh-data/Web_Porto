@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GardenTech Smart Garden IoT - Dzaky Hilmy Haidar</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styling.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script>(function(d){d.classList.add('js');if(window.gsap){d.classList.add('gsap-ok');try{if(sessionStorage.getItem('dhh-nav')==='1'){d.classList.add('cover');setTimeout(function(){d.classList.remove('cover')},3000)}}catch(e){}}})(document.documentElement)</script>
+</head>
+<body class="is-sheet">
+<div class="curtain" aria-hidden="true"><span>Loading archive</span></div>
+<div class="progress" aria-hidden="true"></div>
+<header class="topbar"><div class="wrap topbar__in">
+<a class="brand" href="index.html"><i></i>DHH Portfolio<span class="muted">&nbsp;// Archive of Systems Built</span></a>
+<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+<ul class="nav" id="nav"><li><a href="index.html"><sup>01</sup>Beranda</a></li><li><a href="about_me.html"><sup>02</sup>Tentang Saya</a></li><li><a href="portfolio.html" aria-current="page"><sup>03</sup>Portofolio</a></li><li><a href="pendidikan.html"><sup>04</sup>Pendidikan</a></li><li><a href="pengalaman.html"><sup>05</sup>Pengalaman</a></li><li><a href="blog.html"><sup>06</sup>Blog</a></li><li><a href="contact.html"><sup>07</sup>Kontak</a></li></ul>
+</div></header>
+<main id="main">
+<div class="wrap">
+<div class="crumb mono"><a href="index.html">Archive</a><span>/</span><a href="portfolio.html">Exhibition Hall</a><span>/</span>Artifact // 08</div>
+<header class="sheet__head">
+<div class="sheet__no" aria-hidden="true"><small>ARTIFACT //</small><span data-count="8">08</span><div class="stamp sheet__stamp" data-stamp><svg viewBox="0 0 132 132" aria-hidden="true"><defs><path id="sp-p8" d="M66,66 m-52,0 a52,52 0 1,1 104,0 a52,52 0 1,1 -104,0"/></defs><circle cx="66" cy="66" r="63" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="66" cy="66" r="38" fill="none" stroke="currentColor" stroke-width="1"/><g class="ring"><text><textPath href="#sp-p8" textLength="325" lengthAdjust="spacing">CATALOGUED // ARTIFACT // </textPath></text></g><text class="core" x="66" y="76" text-anchor="middle">08</text></svg></div></div>
+<div class="sheet__title"><h1 data-split>GardenTech: Dashboard Smart Garden Berbasis IoT (ESP32, MQTT, FastAPI)</h1><p class="meta">Diperbarui pada: 2 Desember 2026 | Penulis: Dzaky Hilmy Haidar</p></div>
+</header>
+<dl class="spec" data-reveal>
+<div><dt>Catalog No.</dt><dd>ARTIFACT // 08</dd></div>
+<div><dt>Category</dt><dd>IoT</dd></div>
+<div><dt>Role</dt><dd>Anggota Kelompok 3 · Pemrograman IoT</dd></div>
+<div><dt>Year</dt><dd>2026</dd></div>
+<div class="w2"><dt>Stack</dt><dd>ESP32 · MQTT (HiveMQ) · FastAPI · Python · SQLAlchemy · MySQL · JWT · HTML/CSS/JS · Chart.js</dd></div>
+<div class="w2"><dt>Architecture</dt><dd>ESP32 → broker HiveMQ (MQTT) → backend FastAPI → MySQL → dashboard web.</dd></div>
+<div class="w2"><dt>Status</dt><dd><span class="dot"></span>Tugas akhir mata kuliah</dd></div>
+<div class="w2"><dt>Updated</dt><dd>2 Desember 2026</dd></div>
+</dl>
+<div class="sheet__fig" data-reveal><figure class="specimen"><div class="specimen__img"><img src="img_gardentech.png" alt="Dashboard GardenTech Smart Garden" loading="eager"></div>
+<figcaption><b>FIG. 8.1</b><span>Gambar 8.1: Dashboard GardenTech (ditampilkan dengan data demo) berisi sensor, tren kelembapan, kontrol pompa, dan log aktivitas.</span></figcaption></figure></div>
+<section class="panel" data-reveal><div class="panel__label">SEC. 01<span>ARTIFACT // 08</span></div>
+<div class="panel__body"><section>
+<h2>1. Ringkasan Eksekutif</h2>
+<p><strong>GardenTech</strong> adalah sistem informasi berbasis web untuk memantau dan mengendalikan kebun cerdas (<em>Smart Garden</em>). Perangkat ESP32 dengan berbagai sensor mengirim data secara <em>real-time</em> melalui MQTT, lalu backend menyimpannya dan dashboard menampilkannya. Proyek kelompok (Kelompok 3) ini dikerjakan pada mata kuliah Pemrograman IoT.</p>
+<div class="note">
+<strong>Sorotan Utama:</strong>
+<ul>
+<li><strong>Pipeline IoT lengkap:</strong> ESP32 → broker HiveMQ Cloud (MQTT) → backend FastAPI → database MySQL → dashboard web.</li>
+<li><strong>Dua arah:</strong> dashboard tidak hanya memantau, tetapi juga mengirim perintah ke pompa, buzzer, dan LED.</li>
+<li><strong>Penyiraman otomatis</strong> berdasarkan ambang batas kelembapan tanah yang dapat diatur, plus mode siram manual.</li>
+</ul>
+</div>
+</section></div></section><section class="panel" data-reveal><div class="panel__label">SEC. 02<span>ARTIFACT // 08</span></div>
+<div class="panel__body"><section>
+<h2>2. Perangkat &amp; Sensor</h2>
+<ul>
+<li><strong>ESP32 DevKit V1</strong> sebagai mikrokontroler utama.</li>
+<li><strong>Soil Moisture Sensor</strong> untuk kelembapan tanah dan <strong>DHT22</strong> untuk suhu serta kelembapan udara.</li>
+<li><strong>Sensor arus INA219</strong> untuk memantau tegangan dan daya pompa.</li>
+<li><strong>Sensor Ultrasonic</strong> untuk mendeteksi objek atau hama di area kebun.</li>
+<li><strong>Aktuator:</strong> pompa air mini DC (via relay), buzzer alarm, dan LED indikator.</li>
+</ul>
+</section></div></section><section class="panel" data-reveal><div class="panel__label">SEC. 03<span>ARTIFACT // 08</span></div>
+<div class="panel__body"><section>
+<h2>3. Fitur Dashboard</h2>
+<ul>
+<li>Kartu ringkasan sensor dan <strong>grafik tren</strong> kelembapan tanah menggunakan Chart.js.</li>
+<li>Halaman <strong>Devices, Sensors, Actuators, Charts &amp; History, dan Logs</strong> untuk pemantauan dan penelusuran riwayat.</li>
+<li>Pengaturan koneksi backend/MQTT serta <strong>manajemen pengguna</strong> berbasis peran dengan autentikasi token (JWT).</li>
+<li>Mode demo dengan data dummy sehingga antarmuka dapat dicoba tanpa perangkat keras.</li>
+</ul>
+</section></div></section><section class="panel" data-reveal><div class="panel__label">SEC. 04<span>ARTIFACT // 08</span></div>
+<div class="panel__body"><section>
+<h2>4. Arsitektur Backend</h2>
+<p>Backend FastAPI menyusun pesan MQTT yang masuk per-topik (misalnya <code>sensor/soil</code>, <code>sensor/suhu</code>, <code>sensor/daya</code>) menjadi satu snapshot pembacaan sensor, lalu menyimpannya ke MySQL melalui SQLAlchemy. Untuk arah sebaliknya, backend mempublikasikan perintah ON/OFF ke topik kontrol aktuator. Struktur kode dipisah ke <code>api</code>, <code>models</code>, <code>schemas</code>, dan <code>database</code> agar rapi dan mudah dikembangkan.</p>
+</section></div></section><section class="panel" data-reveal><div class="panel__label">SEC. 05<span>ARTIFACT // 08</span></div>
+<div class="panel__body"><section>
+<h2>5. Peran &amp; Hasil</h2>
+<p>Pada proyek kelompok ini saya terlibat dalam pengembangan sistem informasi berbasis web yang menjadi tugas akhir mata kuliah. Dari proyek ini saya belajar menyambungkan perangkat keras, protokol pesan, API, database, dan antarmuka menjadi satu sistem yang utuh. Topik ini juga saya bahas lebih lanjut pada artikel <a href="artikel_2.html">Smart Farming: Arduino Uno</a>.</p>
+</section></div></section><section class="panel" data-reveal><div class="panel__label">SEC. 06<span>ARTIFACT // 08</span></div>
+<div class="panel__body"><section>
+<h2>6. Teknologi yang Digunakan</h2>
+<p>Kombinasi perangkat keras, protokol IoT, dan teknologi web.</p>
+<div class="tags">
+<span class="tag">ESP32</span><span class="tag">MQTT (HiveMQ)</span><span class="tag">FastAPI</span><span class="tag">Python</span><span class="tag">SQLAlchemy</span><span class="tag">MySQL</span><span class="tag">JWT</span><span class="tag">HTML/CSS/JS</span><span class="tag">Chart.js</span>
+</div>
+</section></div></section><div class="wrap-cta" data-reveal><div class="cta"><span class="kicker">Next action</span><h3>Proyek Kelompok Pemrograman IoT</h3>
+<div class="cta__txt"><p>Tertarik dengan IoT, otomasi pertanian cerdas, atau ingin berkolaborasi? Silakan hubungi saya.</p><div class="btn-row"><a class="btn btn--paper" href="contact.html">Hubungi Saya <svg class="arrow" viewBox="0 0 16 10" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M0 5h15M11 1l4 4-4 4"/></svg></a></div></div></div></div>
+<nav class="pager" aria-label="Artifact navigation"><a href="porto_7.html" rel="prev"><span class="mono"><svg class="arrow" viewBox="0 0 16 10" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M16 5H1M5 1L1 5l4 4"/></svg> Previous Artifact // 07</span><b>SI-MOM</b></a><a href="portfolio.html"><span class="mono">Archive Index <svg class="arrow" viewBox="0 0 16 10" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M0 5h15M11 1l4 4-4 4"/></svg></span><b>Exhibition Hall</b></a></nav>
+</div>
+</main>
+<footer class="footer"><div class="wrap footer__in">
+<div><p class="footer__big">Dzaky Hilmy Haidar</p>
+<p>&copy; 2026 <strong>Dzaky Hilmy Haidar</strong>. All Rights Reserved.</p></div>
+<p>Archive // 2026 &nbsp;&middot;&nbsp; <a href="portfolio.html">Exhibition Hall</a> &nbsp;&middot;&nbsp; <a href="contact.html">Contact</a></p>
+</div></footer>
+<script src="logic.js"></script>
+</body>
+</html>

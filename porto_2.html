@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Deepfake Detection Analysis - Dzaky Hilmy Haidar</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styling.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script>(function(d){d.classList.add('js');if(window.gsap){d.classList.add('gsap-ok');try{if(sessionStorage.getItem('dhh-nav')==='1'){d.classList.add('cover');setTimeout(function(){d.classList.remove('cover')},3000)}}catch(e){}}})(document.documentElement)</script>
+</head>
+<body class="is-sheet">
+<div class="curtain" aria-hidden="true"><span>Loading archive</span></div>
+<div class="progress" aria-hidden="true"></div>
+<header class="topbar"><div class="wrap topbar__in">
+<a class="brand" href="index.html"><i></i>DHH Portfolio<span class="muted">&nbsp;// Archive of Systems Built</span></a>
+<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+<ul class="nav" id="nav"><li><a href="index.html"><sup>01</sup>Beranda</a></li><li><a href="about_me.html"><sup>02</sup>Tentang Saya</a></li><li><a href="portfolio.html" aria-current="page"><sup>03</sup>Portofolio</a></li><li><a href="pendidikan.html"><sup>04</sup>Pendidikan</a></li><li><a href="pengalaman.html"><sup>05</sup>Pengalaman</a></li><li><a href="blog.html"><sup>06</sup>Blog</a></li><li><a href="contact.html"><sup>07</sup>Kontak</a></li></ul>
+</div></header>
+<main id="main">
+<div class="wrap">
+<div class="crumb mono"><a href="index.html">Archive</a><span>/</span><a href="portfolio.html">Exhibition Hall</a><span>/</span>Artifact // 02</div>
+<header class="sheet__head">
+<div class="sheet__no" aria-hidden="true"><small>ARTIFACT //</small><span data-count="2">02</span><div class="stamp sheet__stamp" data-stamp><svg viewBox="0 0 132 132" aria-hidden="true"><defs><path id="sp-p2" d="M66,66 m-52,0 a52,52 0 1,1 104,0 a52,52 0 1,1 -104,0"/></defs><circle cx="66" cy="66" r="63" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="66" cy="66" r="38" fill="none" stroke="currentColor" stroke-width="1"/><g class="ring"><text><textPath href="#sp-p2" textLength="325" lengthAdjust="spacing">CATALOGUED // ARTIFACT // </textPath></text></g><text class="core" x="66" y="76" text-anchor="middle">02</text></svg></div></div>
+<div class="sheet__title"><h1 data-split>Deepfake Detection Analysis: Identifikasi Media Sintetis &amp; Audit Karakteristik AI</h1><p class="meta">Diterbitkan pada: 7 Mei 2026 | Penulis: Dzaky Hilmy Haidar</p></div>
+</header>
+<dl class="spec" data-reveal>
+<div><dt>Catalog No.</dt><dd>ARTIFACT // 02</dd></div>
+<div><dt>Category</dt><dd>Teknis</dd></div>
+<div><dt>Role</dt><dd>Data Analyst</dd></div>
+<div><dt>Year</dt><dd>2026</dd></div>
+<div class="w2"><dt>Stack</dt><dd>Jupyter Notebook · Analisis Metadata Forensik</dd></div>
+<div class="w2"><dt>Architecture</dt><dd>Audit metadata forensik: kategorisasi resolusi dan tingkat kesulitan, vectorization untuk statistik distribusi metode.</dd></div>
+<div class="w2"><dt>Status</dt><dd><span class="dot"></span>Dipublikasikan · kode tersedia</dd></div>
+<div class="w2"><dt>Published</dt><dd>7 Mei 2026</dd></div>
+</dl>
+<div class="sheet__fig" data-reveal><figure class="specimen"><div class="specimen__img"><img src="Projek_2.png" alt="Analisis Deteksi Deepfake" loading="eager"></div>
+<figcaption><b>FIG. 2.1</b><span>Gambar 2.1: Audit distribusi metode generatif dan skor kepercayaan deteksi.</span></figcaption></figure></div>
+<section class="panel" data-reveal><div class="panel__label">SEC. 01<span>ARTIFACT // 02</span></div>
+<div class="panel__body"><section>
+<h2>1. Ringkasan Eksekutif</h2>
+<p>
+                Di era kemajuan AI generatif tahun 2026, kemampuan membedakan antara media autentik dan manipulasi digital menjadi sangat krusial bagi keamanan siber. Proyek ini melakukan audit data terhadap dataset deteksi deepfake yang mencakup lebih dari 6.500 sampel wajah asli dan buatan AI (StyleGAN3).
+            </p>
+<div class="note">
+<strong>Temuan Utama:</strong>
+<ul>
+<li><strong>Akurasi &amp; Kepercayaan:</strong> Skor kepercayaan (<em>confidence score</em>) rata-rata &gt;0.90 pada kondisi standar, namun menurun pada kualitas rendah.</li>
+<li><strong>Dominasi Metode:</strong> StyleGAN3 menjadi kontributor utama media sintetis dengan tekstur halus namun anomali pada detail latar belakang.</li>
+<li><strong>Audit Bias:</strong> Variasi kesulitan deteksi ditemukan pada kelompok umur tertentu, menekankan perlunya dataset yang lebih beragam.</li>
+</ul>
+</div>
+</section></div></section><section class="panel" data-reveal><div class="panel__label">SEC. 02<span>ARTIFACT // 02</span></div>
+<div class="panel__body"><section>
+<h2>2. Metodologi &amp; Pre-processing</h2>
+<p>Analisis dilakukan pada metadata forensik gambar wajah untuk mengukur performa algoritma pendeteksi.</p>
+<ul>
+<li><strong>Pembersihan Data:</strong> Memastikan integritas kolom label dan format koleksi data.</li>
+<li><strong>Kategorisasi:</strong> Mengelompokkan data berdasarkan resolusi (High vs Medium) dan tingkat kesulitan (Easy, Medium, Hard).</li>
+<li><strong>Optimasi:</strong> Menggunakan teknik <em>vectorization</em> untuk pengolahan statistik distribusi metode secara cepat.</li>
+</ul>
+</section></div></section><section class="panel" data-reveal><div class="panel__label">SEC. 03<span>ARTIFACT // 02</span></div>
+<div class="panel__body"><section>
+<h2>3. Analisis &amp; Insight Utama</h2>
+<h3>A. Analisis Metode Generatif vs Akurasi</h3>
+<p>Melalui perbandingan <em>Confidence Score</em>, ditemukan metode generatif mana yang paling sulit dideteksi. Hal ini krusial bagi tim keamanan untuk mengidentifikasi metode manipulasi yang paling sering lolos dari filter otomatis.</p>
+<h3>B. Hubungan Resolusi &amp; Kesulitan Deteksi</h3>
+<p>Visualisasi menunjukkan bahwa resolusi rendah (<em>Low Res</em>) meningkatkan kesulitan deteksi secara signifikan. Ini membuktikan pola di mana pelaku sengaja menurunkan kualitas gambar untuk mengelabui algoritma.</p>
+<h3>C. Audit Bias Demografis (Gender &amp; Age)</h3>
+<p>Analisis distribusi label terhadap kelompok umur menunjukkan kerentanan model deteksi terhadap kelompok tertentu (misalnya lansia). Ini merupakan poin penting dalam etika AI dan moderasi konten.</p>
+</section></div></section><section class="panel" data-reveal><div class="panel__label">SEC. 04<span>ARTIFACT // 02</span></div>
+<div class="panel__body"><section>
+<h2>4. Kesimpulan &amp; Rekomendasi Keamanan</h2>
+<p>Berdasarkan audit data tersebut, langkah strategis yang direkomendasikan adalah:</p>
+<ol>
+<li><strong>Penguatan Model:</strong> Pelatihan khusus pada gambar berkualitas rendah dan kompresi tinggi.</li>
+<li><strong>Mitigasi Bias:</strong> Menambah sampel data pada kelompok demografis dengan tingkat kesulitan "Hard".</li>
+<li><strong>Forensik Digital:</strong> Mengintegrasikan metadata sebagai lapisan pertahanan tambahan dalam verifikasi identitas.</li>
+</ol>
+</section></div></section><div class="wrap-cta" data-reveal><div class="cta"><span class="kicker">Next action</span><h3>Data Forensics Project</h3>
+<div class="cta__txt"><p>Analisis ini menggunakan dataset metadata forensik untuk mengevaluasi bias dan akurasi model AI. Dokumentasi teknis tersedia melalui tautan di bawah.</p><div class="btn-row"><a class="btn btn--paper" href="https://nbviewer.org/github/dhh-data/Data-Analysis_Porto_2/blob/main/Untitled.ipynb" target="_blank" rel="noopener">Lihat Source Code <svg class="arrow" viewBox="0 0 16 10" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M0 5h15M11 1l4 4-4 4"/></svg></a></div></div></div></div>
+<nav class="pager" aria-label="Artifact navigation"><a href="porto_1.html" rel="prev"><span class="mono"><svg class="arrow" viewBox="0 0 16 10" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M16 5H1M5 1L1 5l4 4"/></svg> Previous Artifact // 01</span><b>Analisis Saham Global</b></a><a href="porto_3.html" rel="next"><span class="mono">Next Artifact <svg class="arrow" viewBox="0 0 16 10" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M0 5h15M11 1l4 4-4 4"/></svg> // 03</span><b>D&#x27;Roasting Indonesia Cabang Villa Tangerang</b></a></nav>
+</div>
+</main>
+<footer class="footer"><div class="wrap footer__in">
+<div><p class="footer__big">Dzaky Hilmy Haidar</p>
+<p>&copy; 2026 <strong>Dzaky Hilmy Haidar</strong>. All Rights Reserved.</p></div>
+<p>Archive // 2026 &nbsp;&middot;&nbsp; <a href="portfolio.html">Exhibition Hall</a> &nbsp;&middot;&nbsp; <a href="contact.html">Contact</a></p>
+</div></footer>
+<script src="logic.js"></script>
+</body>
+</html>
